@@ -67,27 +67,6 @@ export default function Home() {
 
       <Carousel />
 
-      <section id="premios" className="new-prizes band">
-        <div className="wrap">
-          <div className="new-section-heading">
-            <span className="eyebrow">Um único prêmio</span>
-            <h2>Uma cesta especial para uma futura mamãe</h2>
-            <p>Um único sorteio, um único número vencedor e uma cesta como prêmio.</p>
-          </div>
-          <article className="single-basket-card">
-            <div className="single-basket-photo">
-              <img src={firstImage} alt={`Imagem ilustrativa: ${basketTitle}`} loading="lazy" />
-            </div>
-            <div className="single-basket-body">
-              <span className="eyebrow">A cesta do sorteio</span>
-              <h3>{basketTitle}</h3>
-              <p>{basketDescription}</p>
-              <a className="btn" href="#form-card">Quero participar</a>
-              <p className="single-basket-note">Imagem ilustrativa. Consulte o regulamento para conferir o prêmio e as condições de participação.</p>
-            </div>
-          </article>
-        </div>
-      </section>
 
       <section className="new-how band" id="como-funciona">
         <div className="wrap">
