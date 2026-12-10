@@ -67,18 +67,6 @@ export default function Home() {
 
       <Carousel />
 
-
-      <section className="new-how band" id="como-funciona">
-        <div className="wrap">
-          <div className="new-section-heading"><span className="eyebrow">Simples e gratuito</span><h2>Como funciona?</h2><p>Três passos para participar dessa surpresa.</p></div>
-          <div className="new-how-grid">
-            <div className="new-step"><span className="new-step-icon">01</span><div><h3>Preencha seu cadastro</h3><p>Conte um pouquinho sobre você no formulário seguro.</p></div></div>
-            <div className="new-step"><span className="new-step-icon">02</span><div><h3>Receba seu número</h3><p>Seu número e protocolo são gerados na hora. Guarde-os com carinho.</p></div></div>
-            <div className="new-step"><span className="new-step-icon">03</span><div><h3>Acompanhe o resultado</h3><p>Consulte o único número vencedor na página de resultados.</p></div></div>
-          </div>
-        </div>
-      </section>
-
       <section className="new-invite band" id="participar"><div className="wrap new-invite-grid">
         <div className="new-invite-copy"><span className="eyebrow">Sua jornada merece carinho</span><h2>Preparada para participar?</h2><p>Reserve seu número gratuitamente e acompanhe tudo com tranquilidade. Estamos torcendo por você!</p><img src="/media/mao-bebe.webp" alt="Mão delicada segurando a mão de um recém-nascido" loading="lazy" /><div className="new-invite-points"><span>✓ Sem compra</span><span>✓ Cadastro individual</span><span>✓ Consulta por protocolo</span></div><div className="home-legal-links"><Link to="/resultado#regulamento" className="subtle-link">Leia o regulamento completo →</Link><Link to="/privacidade" className="subtle-link">Termos de uso e privacidade →</Link></div></div>
         <RegistrationForm />
